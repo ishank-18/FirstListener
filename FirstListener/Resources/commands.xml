@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<commands>
+	<command key="new_workflow">
+		<phrase>new workflow</phrase>
+		<phrase>create new workflow</phrase>
+		<phrase>add new workflow</phrase>
+	</command>
+	<command key="open_file">
+		<phrase>open file</phrase>
+		<phrase>load file</phrase>
+		<phrase>import file</phrase>
+	</command>
+	<command key="save_workflow">
+		<phrase>save workflow</phrase>
+	</command>
+	<command key="exit_application">
+		<phrase>exit application</phrase>
+		<phrase>close application</phrase>
+		<phrase>quit application</phrase>
+		<phrase>exit</phrase>
+		<phrase>close</phrase>
+		<phrase>quit</phrase>
+	</command>
+	<command key="open_export">
+		<phrase>open export</phrase>
+		<phrase>show export</phrase>
+		<phrase>launch export</phrase>
+	</command>
+	<command key="open_manage">
+		<phrase>open manage</phrase>
+		<phrase>show manage</phrase>
+		<phrase>launch manage</phrase>
+	</command>
+	<command key="open_report">
+		<phrase>open report</phrase>
+		<phrase>show report</phrase>
+		<phrase>launch report</phrase>
+	</command>
+	<command key="open_settings">
+		<phrase>open settings</phrase>
+		<phrase>show settings</phrase>
+		<phrase>launch settings</phrase>
+	</command>
+	<command key="open_about">
+		<phrase>open about</phrase>
+		<phrase>show about</phrase>
+		<phrase>launch about</phrase>
+	</command>
+	<command key="open_contact">
+		<phrase>open contact</phrase>
+		<phrase>show contact</phrase>
+		<phrase>launch contact</phrase>
+	</command>
+	<command key="open_documentation">
+		<phrase>open documentation</phrase>
+		<phrase>show documentation</phrase>
+		<phrase>launch documentation</phrase>
+	</command>
+	<command key="add_calculator_tool">
+		<phrase>add calculator tool</phrase>
+		<phrase>insert calculator tool</phrase>
+		<phrase>place calculator tool</phrase>
+		<phrase>calculator tool</phrase>
+		<phrase>add calculator</phrase>
+	</command>
+	<command key="add_button_tool">
+		<phrase>add button tool</phrase>
+		<phrase>insert button tool</phrase>
+		<phrase>place button tool</phrase>
+	</command>
+	<command key="add_text_box_tool">
+		<phrase>add text box tool</phrase>
+		<phrase>add text box</phrase>
+		<phrase>insert text box tool</phrase>
+		<phrase>place text box tool</phrase>
+	</command>
+	<command key="add_combo_box_tool">
+		<phrase>add combo box tool</phrase>
+		<phrase>insert combo box tool</phrase>
+		<phrase>place combo box tool</phrase>
+	</command>
+	<command key="close_dialog">
+		<phrase>close dialog</phrase>
+	</command>
+	<command key="close_workflow">
+		<phrase>close workflow</phrase>
+	</command>
+</commands>
